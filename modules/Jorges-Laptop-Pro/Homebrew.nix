@@ -58,6 +58,7 @@
       # "fluxer" # not yet available
       "helium-browser"
       "iina"
+      "ladybird"
       "libreoffice"
       "macpass"
       "musicbrainz-picard"
